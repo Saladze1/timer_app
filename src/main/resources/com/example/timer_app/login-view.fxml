@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.timer_app.controller.LoginController"
+      spacing="15" alignment="CENTER"
+      style="-fx-padding: 30; -fx-background-color: #f4f4f4;">
+
+    <Label text="Timer App Login"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="usernameField"
+               promptText="Enter username"
+               maxWidth="220"/>
+
+    <PasswordField fx:id="passwordField"
+                   promptText="Enter password"
+                   maxWidth="220"/>
+
+    <Button text="Login"
+            onAction="#handleLogin"
+            prefWidth="120"
+            style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+
+    <Label fx:id="messageLabel"
+           text=""
+           style="-fx-text-fill: red;"/>
+
+</VBox>
